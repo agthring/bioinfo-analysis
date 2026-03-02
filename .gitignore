@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bam
+*.fastq.gz
+*.vcf
+results/
+output/
+.idea/
+.DS_Store
+Thumbs.db
+
